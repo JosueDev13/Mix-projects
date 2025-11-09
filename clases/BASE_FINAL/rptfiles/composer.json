@@ -1,0 +1,7 @@
+{
+    "require": {
+        "dompdf/dompdf": "^0.6.2",
+        "mpdf/mpdf": "^8.2",
+        "phpoffice/phpspreadsheet": "^2.1"
+    }
+}

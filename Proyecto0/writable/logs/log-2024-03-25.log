@@ -1,0 +1,24 @@
+INFO - 2024-03-25 00:57:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-03-25 00:57:04 --> Undefined array key "usuario"
+in APPPATH\Views\Layout.php on line 69.
+ 1 APPPATH\Views\Layout.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usuario"', 'C:\\xampp\\htdocs\\Proyecto0\\app\\Views\\Layout.php', 69)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\xampp\\htdocs\\Proyecto0\\app\\Views\\Layout.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('Layout', [], true)
+ 5 APPPATH\Controllers\Layout.php(9): view('Layout')
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Layout->LayoutP()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layout))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-03-25 01:37:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-03-25 01:37:20 --> Undefined array key "usuario"
+in APPPATH\Views\Layout.php on line 69.
+ 1 APPPATH\Views\Layout.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usuario"', 'C:\\xampp\\htdocs\\Proyecto0\\app\\Views\\Layout.php', 69)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\xampp\\htdocs\\Proyecto0\\app\\Views\\Layout.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('Layout', [], true)
+ 5 APPPATH\Controllers\Layout.php(9): view('Layout')
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Layout->LayoutP()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Layout))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

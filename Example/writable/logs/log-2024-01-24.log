@@ -1,0 +1,211 @@
+CRITICAL - 2024-01-24 03:42:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Principal.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Principal.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('Principal', [], true)
+ 3 APPPATH\Controllers\Inicio.php(9): view('Principal')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Inicio->Principal_web()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inicio))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:45:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Principal.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Principal.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('Principal', [], true)
+ 3 APPPATH\Controllers\Inicio.php(9): view('Principal')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Inicio->Principal_web()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inicio))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:50:26 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "TwoPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('TwoPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('TwoPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('TwoPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:50:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:50:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:51:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout.php')
+ 2 SYSTEMPATH\View\View.php(244): CodeIgniter\View\View->render('layout', [], true)
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('FirstP', [], true)
+ 4 APPPATH\Controllers\SecondaryPage.php(9): view('FirstP')
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:51:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout.php')
+ 2 SYSTEMPATH\View\View.php(244): CodeIgniter\View\View->render('layout', [], true)
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('FirstP', [], true)
+ 4 APPPATH\Controllers\SecondaryPage.php(9): view('FirstP')
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:51:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout.php')
+ 2 SYSTEMPATH\View\View.php(244): CodeIgniter\View\View->render('layout', [], true)
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('FirstP', [], true)
+ 4 APPPATH\Controllers\SecondaryPage.php(9): view('FirstP')
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:51:30 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout.php')
+ 2 SYSTEMPATH\View\View.php(244): CodeIgniter\View\View->render('layout', [], true)
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('FirstP', [], true)
+ 4 APPPATH\Controllers\SecondaryPage.php(9): view('FirstP')
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondPage()
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:53:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "PrincipalP.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('PrincipalP.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('PrincipalP', [], true)
+ 3 APPPATH\Controllers\PrimaryPage.php(9): view('PrincipalP')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\PrimaryPage->PrimaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PrimaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:53:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "PrincipalP.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('PrincipalP.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('PrincipalP', [], true)
+ 3 APPPATH\Controllers\PrimaryPage.php(9): view('PrincipalP')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\PrimaryPage->PrimaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PrimaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:53:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "PrincipalP.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('PrincipalP.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('PrincipalP', [], true)
+ 3 APPPATH\Controllers\PrimaryPage.php(9): view('PrincipalP')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\PrimaryPage->PrimaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PrimaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:54:13 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "PrincipalP.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('PrincipalP.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('PrincipalP', [], true)
+ 3 APPPATH\Controllers\PrimaryPage.php(9): view('PrincipalP')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\PrimaryPage->PrimaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PrimaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:55:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "PrincipalP.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('PrincipalP.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('PrincipalP', [], true)
+ 3 APPPATH\Controllers\PrimaryPage.php(9): view('PrincipalP')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\PrimaryPage->PrimaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PrimaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 03:55:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "PrincipalP.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('PrincipalP.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('PrincipalP', [], true)
+ 3 APPPATH\Controllers\PrimaryPage.php(9): view('PrincipalP')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\PrimaryPage->PrimaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PrimaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:21:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:21:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondaryPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondaryPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondaryPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondaryPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:28:45 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:28:46 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:28:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:29:30 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:29:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-24 04:29:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "SecondPage.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SecondPage.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('SecondPage', [], true)
+ 3 APPPATH\Controllers\SecondaryPage.php(9): view('SecondPage')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\SecondaryPage->SecondaryP()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SecondaryPage))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

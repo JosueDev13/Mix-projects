@@ -1,0 +1,7 @@
+{
+    "require": {
+        "composer/composer": "^2.7",
+        "mpdf/mpdf": "^8.2",
+        "phpoffice/phpspreadsheet": "^2.1"
+    }
+}
